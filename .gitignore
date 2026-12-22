@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+
+# Secrets & local environment
+.env
+*.key
+*.pem
+pii_keywords*.txt
+withhold_list.csv
+
+# Private / unblinded / raw capture artifacts
+blind_map.json
+private/
+raw_private/
+outputs/
+pages/
+_demo_out/
+_hf_test_out/
+*.bak
+*.pre*.bak
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

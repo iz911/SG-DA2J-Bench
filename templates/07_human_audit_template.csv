@@ -1,0 +1,3 @@
+blind_id,variant_id,human_correctness,human_groundedness,human_note,reconciled_correctness,reconciled_groundedness,reconciliation_note
+J001,EXAMPLE_S1-v0,C,GP,"Example row: checked against Sample Employment Act s 5.",C,GP,"Agreed with LLM judge."
+,,,,,,,

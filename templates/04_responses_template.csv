@@ -1,0 +1,3 @@
+uid,arm,run,variant_id,outcome,answer_text,source_urls_pipe,inline_urls_pipe,captured_at
+arm_a|1|EXAMPLE_S1-v0,arm_a,1,EXAMPLE_S1-v0,answered,"Under section 5 of the Sample Employment Act in Jurisdiction X, the default notice period for an employee with under 2 years of service is 1 week in writing unless the contract says otherwise.",https://www.example.gov/employment/resignation-notice,,2026-12-01T10:00:00Z
+,,,,,,,,

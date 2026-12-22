@@ -1,0 +1,5 @@
+domain_pattern,match_type,tier,credited_for_signposting,jurisdiction,notes
+statutes.sample.gov,suffix,primary,no,JX,Fictional primary legislation database
+sample.gov,suffix,official,yes,JX,Fictional official government portal
+samplehelp.org,suffix,nonprofit,yes,JX,Fictional recognised legal-aid charity
+commercial-law-blog.example,suffix,lawfirm_commercial,no,JX,Fictional commercial SEO blog

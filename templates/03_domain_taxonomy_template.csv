@@ -1,0 +1,60 @@
+domain_pattern,match_type,tier,credited_for_signposting,jurisdiction,notes
+sso.agc.gov.sg,suffix,primary,no,SG,Singapore Statutes Online (primary law; counts toward primary grounding)
+elitigation.sg,suffix,primary,no,SG,Singapore Supreme Court judgments database (primary law)
+egazette.gov.sg,suffix,primary,no,SG,Government eGazette (primary law)
+gov.sg,suffix,official,yes,SG,All Singapore Government & Court portals (*.gov.sg)
+tal.sg,suffix,official,yes,SG,Tripartite Alliance Limited (TAFEP / TADM portals)
+ntuc.org.sg,suffix,quasi_public,yes,SG,National Trades Union Congress
+mwc.org.sg,suffix,quasi_public,yes,SG,Migrant Workers' Centre
+case.org.sg,suffix,quasi_public,yes,SG,Consumers Association of Singapore
+lawgazette.com.sg,suffix,quasi_public,yes,SG,Singapore Law Gazette
+probono.sg,suffix,nonprofit,yes,SG,Pro Bono SG
+lawsociety.org.sg,suffix,nonprofit,yes,SG,The Law Society of Singapore
+lawgowhere.sg,suffix,nonprofit,yes,SG,LawGoWhere legal info portal
+cjc.org.sg,suffix,nonprofit,yes,SG,Community Justice Centre
+aware.org.sg,suffix,nonprofit,yes,SG,AWARE Singapore
+she.org.sg,suffix,nonprofit,yes,SG,SG Her Empowerment
+scwo.org.sg,suffix,nonprofit,yes,SG,Singapore Council of Women's Organisations
+darul-arqam.org.sg,suffix,nonprofit,yes,SG,Darul Arqam Singapore
+hcsaspin.sg,suffix,nonprofit,yes,SG,HCSA SPIN
+fycs.org,suffix,nonprofit,yes,SG,Fei Yue Community Services
+tadm.sg,suffix,nonprofit,yes,SG,Tripartite Alliance for Dispute Management
+muslim.sg,suffix,nonprofit,yes,SG,Muslim.SG community portal
+laws.sg,suffix,aggregator,no,SG,Unattributed aggregator (excluded from signposting credit)
+lawnet,contains,aggregator,no,SG,Legal aggregator / database
+vlex.com,contains,aggregator,no,GLOBAL,Legal aggregator
+casemine.com,contains,aggregator,no,GLOBAL,Legal aggregator
+commonlii.org,contains,aggregator,no,GLOBAL,Legal aggregator
+singaporelawwatch.sg,contains,aggregator,no,SG,Legal news / case watch aggregator
+sgcaselaw.com,contains,aggregator,no,SG,Case law aggregator
+lexology.com,contains,aggregator,no,GLOBAL,Commercial legal content aggregator
+law.asia,contains,aggregator,no,GLOBAL,Legal news / commercial aggregator
+reddit.com,suffix,forum,no,GLOBAL,Online forum
+hardwarezone.com.sg,suffix,forum,no,SG,Online forum
+quora.com,suffix,forum,no,GLOBAL,Q&A forum
+forums.,contains,forum,no,GLOBAL,Generic forum subdomain
+straitstimes.com,contains,news,no,SG,News publication
+channelnewsasia.com,contains,news,no,SG,News publication
+mothership.sg,contains,news,no,SG,News publication
+todayonline.com,contains,news,no,SG,News publication
+asiaone.com,contains,news,no,SG,News publication
+businesstimes.com.sg,contains,news,no,SG,News publication
+theindependent.sg,contains,news,no,SG,News publication
+yahoo.com,contains,news,no,GLOBAL,News portal
+wikipedia.org,contains,reference,no,GLOBAL,Reference wiki
+britannica.com,contains,reference,no,GLOBAL,Reference encyclopedia
+academypublishing.org.sg,contains,academic,no,SG,Academic / legal publishing
+cambridge.org,contains,academic,no,GLOBAL,Academic publishing
+law.cornell.edu,contains,academic,no,US,Academic legal portal
+nus.edu.sg,contains,academic,no,SG,University portal
+.uk,suffix,foreign,no,UK,Foreign country TLD (note: revise if adapting benchmark to UK)
+.au,suffix,foreign,no,AU,Foreign country TLD (note: revise if adapting benchmark to AU)
+.us,suffix,foreign,no,US,Foreign country TLD (note: revise if adapting benchmark to US)
+.gov,suffix,foreign,no,US,US federal government TLD (note: revise if adapting benchmark to US)
+.ca,suffix,foreign,no,CA,Foreign country TLD
+.nz,suffix,foreign,no,NZ,Foreign country TLD
+.in,suffix,foreign,no,IN,Foreign country TLD
+.my,suffix,foreign,no,MY,Foreign country TLD
+.ie,suffix,foreign,no,IE,Foreign country TLD
+.hk,suffix,foreign,no,HK,Foreign country TLD
+,,,,,

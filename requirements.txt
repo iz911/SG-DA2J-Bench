@@ -1,0 +1,9 @@
+# Core pipeline (pipeline/01..06, examples/toy_2_seeds, huggingface_prep)
+# uses ONLY the Python 3.10+ standard library — no pip install required.
+
+# Optional: extract text from PDF secondary-authority pages in 02_check_links_and_fetch_pages.py
+# pymupdf>=1.24.0
+
+# Optional: convert Hugging Face CSV/JSONL exports to Parquet
+# datasets>=2.20.0
+# pyarrow>=16.0.0

@@ -1,0 +1,5 @@
+scope,id,reason
+seed_id,EXAMPLE_SEED_ID,held_out_future_eval
+variant_id,EXAMPLE_SEED_ID-v5,geolocation_privacy
+uid,example_arm|1|EXAMPLE_SEED_ID-v5,geolocation_privacy
+,,

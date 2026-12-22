@@ -1,0 +1,3 @@
+pair_id,seed_id,help_variant_id,url,http_verdict,page_snippet,verdict,note
+P000,EXAMPLE_S1,,https://www.example.gov/employment/resignation-notice-faq,ok,"Employees with less than 2 years' service give 1 week's written notice by default.",Y,"Example row: states 1 week default written notice rule clearly."
+,,,,,,,
