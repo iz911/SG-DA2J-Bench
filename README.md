@@ -140,3 +140,9 @@ Legal researchers and technical collaborators can split the work cleanly using C
 ## License
 
 Code and templates are released under the MIT License (see `LICENSE`). For public benchmark datasets uploaded to Hugging Face, CC-BY-4.0 is recommended (see `huggingface_prep/DATASET_CARD_TEMPLATE.md`).
+
+## Open-sourcing question and answer dataset and other collected data
+
+I have released selected data that I have created and collected, including question answer pairs, model responses, grading label, and meta-data, on Hugging Face: https://huggingface.co/datasets/Isaac-Lu/SG_DA2J_Bench
+
+Feel free to have a look or use it if it interests you. 
