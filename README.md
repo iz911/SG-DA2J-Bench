@@ -5,6 +5,8 @@ A jurisdiction-adaptable toolkit for benchmarking **general legal information** 
 The design follows the **"answer-first"** methodology from the *Digital Access to Justice (DA2J) Benchmark for Singapore*: start from verified points of settled everyday law, expand each seed into six single-label-change lay framings, separate substantive **Legal Correctness** from **Groundedness**, **Primary Authority Match**, and **Secondary Authority Signposting** to accountable public/non-profit portals, and validate LLM judging with blind human audits and cross-model agreement.
 
 > **Pure Python stdlib core:** Every script in `pipeline/` runs on Python 3.10+ with zero mandatory third-party packages. CSV templates open directly in Excel or Google Sheets.
+>
+> **Scope note:** Model-harvesting / API-runner scripts and LLM judge-caller scripts are intentionally not included in this repository. The pipeline begins from `04_responses.csv` and any filled blind judging CSV so researchers can plug in their own manual capture or API workflow.
 
 ---
 
@@ -25,7 +27,7 @@ This runs validation (`01`), deterministic scoring (`03`), blind packet & CSV sh
 ```text
 sg-da2j-bench/
 ├── README.md
-├── AUDIT_CHECKLIST.md         # Pre-upload review checklist for maintainers
+├── CITATION.cff
 ├── LICENSE                    # MIT (code); CC-BY-4.0 recommended for datasets
 ├── requirements.txt           # Optional extras only (core is stdlib)
 ├── .gitignore

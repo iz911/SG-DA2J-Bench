@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use SG DA2J Bench, its methodology, templates, or scoring pipeline, please cite it using the metadata below."
+type: software
+title: "SG DA2J Bench: A Digital Access-to-Justice Benchmark for General Legal Information in Singapore"
+authors:
+  - family-names: "Lu"
+    given-names: "Isaac"
+    name-suffix: "Yang"
+year: 2026
+license: MIT
+repository-code: "https://github.com/iz911/SG-DA2J-Bench"
+url: "https://huggingface.co/datasets/Isaac-Lu/SG_DA2J_Bench"
+keywords:
+  - legal-ai
+  - access-to-justice
+  - benchmark
+  - evaluation
+  - singapore

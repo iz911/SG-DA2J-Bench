@@ -22,6 +22,7 @@ import threading
 import time
 import urllib.error
 import urllib.request
+from urllib.parse import urlparse
 from collections import Counter, defaultdict
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
@@ -50,6 +51,9 @@ def fetch_one(
     pages_dir: Path,
     timeout: int,
 ) -> dict:
+    scheme = (urlparse((url or "").strip()).scheme or "").lower()
+    if scheme not in ("http", "https"):
+        return {"status": None, "verdict": "skipped_scheme"}
     try:
         req = urllib.request.Request(
             url,
@@ -144,6 +148,10 @@ def main() -> int:
     skipped = 0
     for nu, raw_u in url_map.items():
         if nu in results:
+            continue
+        if (urlparse(raw_u).scheme or "").lower() not in ("http", "https"):
+            results[nu] = {"status": None, "verdict": "skipped_scheme"}
+            skipped += 1
             continue
         h = url_host(raw_u)
         if not h or h in skip_hosts or any(h.endswith("." + sh) for sh in skip_hosts):
